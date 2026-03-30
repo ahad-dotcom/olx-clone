@@ -1,0 +1,5 @@
+uploads/ads/*
+uploads/avatars/*
+!uploads/ads/.gitkeep
+!uploads/avatars/.gitkeep
+install.php

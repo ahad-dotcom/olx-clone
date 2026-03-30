@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php -r \":*)",
+      "Bash(chmod 755 '/mnt/c/Users/TESLA LAPTOP/coding book 3 with claude/olx/uploads/ads' '/mnt/c/Users/TESLA LAPTOP/coding book 3 with claude/olx/uploads/avatars')"
+    ]
+  }
+}
